@@ -1,0 +1,13 @@
+# Large media / copyrighted source files
+*.epub
+*.pdf
+*.mobi
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+*~
